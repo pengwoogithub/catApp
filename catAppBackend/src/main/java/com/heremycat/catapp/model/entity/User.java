@@ -26,6 +26,9 @@ public class User {
     private String profileImageUrl;
     private LocalDateTime createdAt;
 
+    @Enumerated(EnumType.STRING)
+    private Role role;
+
 
     //getters
     public Long getId(){return id;}
